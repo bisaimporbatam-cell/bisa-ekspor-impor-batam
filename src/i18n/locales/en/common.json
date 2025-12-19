@@ -1,0 +1,42 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "business": "Our Business",
+    "products": "Export Products",
+    "why": "Why Choose Us",
+    "legal": "Legal & Compliance",
+    "contact": "Contact Us"
+  },
+  "buttons": {
+    "learnMore": "Learn More",
+    "contactUs": "Contact Us",
+    "sendMessage": "Send Message",
+    "subscribe": "Subscribe",
+    "viewAll": "View All",
+    "backToTop": "Back to Top"
+  },
+  "form": {
+    "name": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "company": "Company Name",
+    "subject": "Subject",
+    "message": "Your Message",
+    "required": "Required field",
+    "submit": "Submit",
+    "success": "Thank you! Your message has been sent.",
+    "error": "There was an error. Please try again."
+  },
+  "footer": {
+    "rights": "© 2025 BISA EKSPOR IMPOR BATAM. All Rights Reserved.",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "cookiesPolicy": "Cookies Policy",
+    "sitemap": "Sitemap",
+    "newsletter": {
+      "title": "Stay Updated",
+      "subtitle": "Subscribe to our newsletter for the latest updates"
+    }
+  }
+}

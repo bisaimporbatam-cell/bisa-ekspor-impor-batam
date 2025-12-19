@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#006400" />
+      <stop offset="1" stop-color="#000080" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFA500" />
+      <stop offset="1" stop-color="#FFD700" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="1040" cy="130" r="220" fill="#ffffff" opacity="0.08" />
+  <circle cx="160" cy="560" r="280" fill="#ffffff" opacity="0.06" />
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial" fill="#F5F5DC">
+    <text x="90" y="220" font-size="64" font-weight="800">Bisa Ekspor Batam</text>
+    <rect x="90" y="250" width="520" height="10" rx="5" fill="url(#accent)" />
+    <text x="90" y="330" font-size="42" font-weight="700">Trusted Export Partner</text>
+    <text x="90" y="390" font-size="30" opacity="0.92">Logistics • Consulting • Global Network</text>
+    <text x="90" y="460" font-size="26" opacity="0.86">bisaeksporbatam.com</text>
+  </g>
+</svg>

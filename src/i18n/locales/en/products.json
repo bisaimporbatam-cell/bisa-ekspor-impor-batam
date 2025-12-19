@@ -1,0 +1,38 @@
+{
+  "title": "Our Premium Products",
+  "subtitle": "Indonesian Agricultural Excellence",
+  "categories": [
+    {
+      "id": "coffee",
+      "name": "Coffee Beans",
+      "description": "Premium Arabica and Robusta varieties from Indonesia's finest regions.",
+      "image": "/images/products/coffee-beans.jpg",
+      "alt": "Freshly harvested Indonesian coffee beans"
+    },
+    {
+      "id": "spices",
+      "name": "Spices",
+      "description": "Authentic Indonesian spices including pepper, cloves, and nutmeg.",
+      "image": "/images/products/spices.jpg",
+      "alt": "Assorted Indonesian spices"
+    },
+    {
+      "id": "cocoa",
+      "name": "Cocoa",
+      "description": "Premium fermented cocoa beans with rich flavor profiles.",
+      "image": "/images/products/cocoa.jpg",
+      "alt": "Dried cocoa beans from Indonesia"
+    },
+    {
+      "id": "coconut",
+      "name": "Coconut Products",
+      "description": "High-quality coconut-based products including copra and coconut sugar.",
+      "image": "/images/products/coconut.jpg",
+      "alt": "Fresh coconuts and coconut products"
+    }
+  ],
+  "cta": {
+    "text": "Request detailed product catalog",
+    "button": "Download Catalog"
+  }
+}

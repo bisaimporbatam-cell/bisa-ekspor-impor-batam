@@ -1,0 +1,52 @@
+{
+  "title": "Get in Touch",
+  "subtitle": "We'd love to hear from you",
+  "form": {
+    "title": "Send us a Message",
+    "fields": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "company": "Company Name",
+      "subject": "Subject",
+      "message": "Your Message",
+      "submit": "Send Message"
+    },
+    "success": "Thank you! Your message has been sent successfully.",
+    "error": "There was an error sending your message. Please try again."
+  },
+  "info": {
+    "title": "Contact Information",
+    "address": {
+      "title": "Office Address",
+      "line1": "Batam Free Trade Zone",
+      "line2": "Batam, Riau Islands, Indonesia"
+    },
+    "email": {
+      "export": "export@bisaexport.com",
+      "import": "import@bisaexport.com"
+    },
+    "phone": {
+      "primary": "+62 812-3456-7890",
+      "whatsapp": "+62 812-3456-7890"
+    },
+    "hours": {
+      "title": "Business Hours",
+      "weekdays": "Monday - Friday: 9:00 AM - 5:00 PM",
+      "weekends": "Saturday: 9:00 AM - 1:00 PM",
+      "closed": "Sunday & Public Holidays: Closed"
+    }
+  },
+  "map": {
+    "title": "Our Location",
+    "embedUrl": "https://www.google.com/maps/embed?pb=...",
+    "alt": "BISA EKSPOR IMPOR BATAM location on map"
+  },
+  "social": {
+    "title": "Connect With Us",
+    "facebook": "https://facebook.com/bisaexport",
+    "linkedin": "https://linkedin.com/company/bisaexport",
+    "instagram": "https://instagram.com/bisaexport",
+    "youtube": "https://youtube.com/bisaexport"
+  }
+}

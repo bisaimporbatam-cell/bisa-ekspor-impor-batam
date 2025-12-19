@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "title": "Indonesian Agricultural Export & Global Import Solutions",
+    "subtitle": "Showcasing Indonesia's finest agricultural products to the world while facilitating seamless global trade connections",
+    "ctaPrimary": "Explore Our Products",
+    "ctaSecondary": "Contact Our Team",
+    "imageAlt": "Premium Indonesian agricultural products ready for export"
+  },
+  "stats": [
+    {
+      "value": "100+",
+      "label": "Export Destinations"
+    },
+    {
+      "value": "50+",
+      "label": "Product Varieties"
+    },
+    {
+      "value": "15+",
+      "label": "Years Experience"
+    },
+    {
+      "value": "1000+",
+      "label": "Satisfied Clients"
+    }
+  ]
+}

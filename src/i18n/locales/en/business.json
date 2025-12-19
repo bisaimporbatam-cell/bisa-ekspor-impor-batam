@@ -1,0 +1,48 @@
+{
+  "title": "Our Core Business",
+  "subtitle": "Bridging Indonesian Quality with Global Markets",
+  "export": {
+    "title": "Export from Indonesia",
+    "description": "Specializing in premium Indonesian agricultural and beverage products with full KBLI 46319 compliance.",
+    "features": [
+      {
+        "title": "Premium Quality",
+        "description": "Sourced from Indonesia's finest producers"
+      },
+      {
+        "title": "Global Standards",
+        "description": "Meeting international quality and safety requirements"
+      },
+      {
+        "title": "End-to-End Service",
+        "description": "From sourcing to delivery"
+      },
+      {
+        "title": "Certified",
+        "description": "Full compliance with export regulations"
+      }
+    ]
+  },
+  "import": {
+    "title": "Global Import Trading",
+    "description": "Comprehensive B2B import solutions for the Indonesian market.",
+    "features": [
+      {
+        "title": "Global Network",
+        "description": "Access to worldwide suppliers"
+      },
+      {
+        "title": "Market Entry",
+        "description": "Seamless market penetration"
+      },
+      {
+        "title": "Regulatory Expertise",
+        "description": "Navigating Indonesian import regulations"
+      },
+      {
+        "title": "Logistics",
+        "description": "Efficient supply chain management"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+<svg width="500" height="500" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient kiri: cyan ke blue -->
+    <linearGradient id="leftGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" style="stop-color:#00E5FF"/>
+      <stop offset="100%" style="stop-color:#6B7FFF"/>
+    </linearGradient>
+    
+    <!-- Gradient kanan atas: cyan ke orange -->
+    <linearGradient id="topRightGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" style="stop-color:#00E5FF"/>
+      <stop offset="100%" style="stop-color:#FFB366"/>
+    </linearGradient>
+    
+    <!-- Gradient kanan bawah: orange -->
+    <linearGradient id="bottomRightGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFB366"/>
+      <stop offset="100%" style="stop-color:#FF9944"/>
+    </linearGradient>
+    
+    <!-- Gradient bawah: blue -->
+    <linearGradient id="bottomGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" style="stop-color:#6B7FFF"/>
+      <stop offset="100%" style="stop-color:#7B8FFF"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Hexagon dengan huruf B (tanpa background hitam) -->
+  <g>
+    <!-- Sisi kiri hexagon (cyan-blue) -->
+    <path d="M 80 250 L 140 80 L 140 420 Z" fill="url(#leftGrad)"/>
+    
+    <!-- Sisi atas hexagon (cyan-orange) -->
+    <path d="M 140 80 L 360 80 L 420 250 L 360 250 L 280 165 L 210 165 L 210 80 L 140 80 Z" fill="url(#topRightGrad)"/>
+    
+    <!-- Sisi kanan bawah hexagon (orange) -->
+    <path d="M 420 250 L 360 420 L 360 250 Z" fill="url(#bottomRightGrad)"/>
+    
+    <!-- Bagian bawah hexagon (blue) -->
+    <path d="M 140 420 L 210 420 L 210 335 L 360 335 L 360 420 L 360 420 L 140 420 Z" fill="url(#bottomGrad)"/>
+    
+    <!-- Lengkungan atas B (dengan transparansi di tengah) -->
+    <path d="M 210 80 L 280 80 C 340 80 370 110 370 165 C 370 220 340 250 280 250 L 210 250 Z" fill="rgba(0,0,0,0)"/>
+    <circle cx="295" cy="165" r="60" fill="url(#topRightGrad)"/>
+    
+    <!-- Lengkungan bawah B (dengan transparansi di tengah) -->
+    <path d="M 210 250 L 300 250 C 370 250 400 285 400 335 C 400 385 370 420 300 420 L 210 420 Z" fill="rgba(0,0,0,0)"/>
+    <circle cx="315" cy="335" r="65" fill="url(#bottomRightGrad)"/>
+    
+    <!-- Bar vertikal kiri B (transparan untuk membuat cutout) -->
+    <rect x="140" y="80" width="70" height="340" fill="rgba(0,0,0,0)"/>
+  </g>
+</svg>

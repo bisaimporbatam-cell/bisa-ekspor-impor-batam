@@ -1,0 +1,73 @@
+{
+  "title": "About BISA EKSPOR IMPOR BATAM",
+  "subtitle": "Your Trusted Partner in Global Trade",
+  "description": "With over 15 years of experience, we specialize in connecting Indonesian agricultural producers with global markets while facilitating international trade solutions.",
+  "vision": {
+    "title": "Our Vision",
+    "description": "To be the leading bridge between Indonesian agricultural excellence and global markets through sustainable and ethical trading practices."
+  },
+  "mission": {
+    "title": "Our Mission",
+    "description": "To deliver premium Indonesian agricultural products worldwide while maintaining the highest standards of quality, reliability, and customer satisfaction."
+  },
+  "team": {
+    "title": "Leadership Team",
+    "ceo": {
+      "name": "[CEO Name]",
+      "position": "Chief Executive Officer",
+      "bio": "With extensive experience in international trade, our CEO leads the company's vision and global expansion strategies.",
+      "image": "/images/team/ceo.jpg",
+      "alt": "CEO of BISA EKSPOR IMPOR BATAM"
+    },
+    "viceCeo": {
+      "name": "[Vice CEO Name]",
+      "position": "Vice Chief Executive Officer",
+      "bio": "Overseas daily operations and ensures seamless execution of our import-export activities.",
+      "image": "/images/team/vice-ceo.jpg",
+      "alt": "Vice CEO of BISA EKSPOR IMPOR BATAM"
+    }
+  },
+  "whyChooseUs": {
+    "title": "Why Choose Us",
+    "features": [
+      {
+        "title": "Local Expertise",
+        "description": "Deep understanding of Indonesian agricultural sector",
+        "icon": "local_expertise"
+      },
+      {
+        "title": "Global Network",
+        "description": "Established connections with international buyers",
+        "icon": "global_network"
+      },
+      {
+        "title": "Quality Assurance",
+        "description": "Rigorous quality control processes",
+        "icon": "quality"
+      },
+      {
+        "title": "Regulatory Compliance",
+        "description": "Full compliance with international trade regulations",
+        "icon": "compliance"
+      }
+    ]
+  },
+  "legal": {
+    "title": "Legal & Compliance",
+    "description": "We operate in full compliance with all Indonesian and international trade regulations.",
+    "sections": [
+      {
+        "title": "Export Operations",
+        "description": "Licensed under KBLI 46319 for wholesale trading of agricultural products."
+      },
+      {
+        "title": "Import Operations",
+        "description": "Fully compliant with Indonesian import regulations and customs requirements."
+      },
+      {
+        "title": "Certifications",
+        "description": "Holding all necessary certifications for international trade operations."
+      }
+    ]
+  }
+}

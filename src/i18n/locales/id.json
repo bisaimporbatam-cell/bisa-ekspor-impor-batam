@@ -1,0 +1,198 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang Kami",
+    "business": "Bisnis Kami",
+    "products": "Produk Ekspor",
+    "why": "Mengapa Memilih Kami",
+    "legal": "Legal & Kepatuhan",
+    "contact": "Hubungi Kami"
+  },
+  "hero": {
+    "title": "Ekspor Pertanian Indonesia & Solusi Impor Global",
+    "subtitle": "Mempromosikan produk pertanian Indonesia ke pasar global dan memfasilitasi impor dari seluruh negara",
+    "exportCta": "Ekspor dari Indonesia",
+    "importCta": "Impor ke Indonesia",
+    "location": "Berlokasi strategis di Zona Perdagangan Bebas Batam"
+  },
+  "about": {
+    "title": "Tentang Kami",
+    "subtitle": "Mitra Terpercaya Anda dalam Perdagangan Internasional",
+    "description": "BISA EKSPOR IMPOR BATAM adalah perusahaan perdagangan B2B profesional yang mengkhususkan diri dalam ekspor pertanian Indonesia dan solusi impor global. Berbasis di Zona Perdagangan Bebas Batam yang strategis, kami menghubungkan produsen Indonesia dengan pasar internasional.",
+    "vision": "Visi",
+    "visionText": "Menjadi perusahaan perdagangan ekspor pertanian terkemuka di Indonesia, diakui secara global untuk kualitas, kepatuhan, dan keandalan.",
+    "mission": "Misi",
+    "missionText": "Mempromosikan keunggulan pertanian Indonesia ke seluruh dunia sambil memfasilitasi solusi perdagangan impor yang lancar untuk mendorong pertumbuhan ekonomi.",
+    "ceo": "Chief Executive Officer",
+    "ceoDesc": "Bertanggung jawab atas visi perusahaan, strategi perdagangan internasional, dan pertumbuhan ekspor Indonesia.",
+    "viceCeo": "Vice Chief Executive Officer",
+    "viceCeoDesc": "Bertanggung jawab atas operasi impor, kepatuhan, koordinasi logistik, dan hubungan mitra."
+  },
+  "business": {
+    "title": "Bisnis Kami",
+    "subtitle": "Keahlian Ganda dalam Perdagangan Ekspor & Impor",
+    "exportTitle": "Ekspor dari Indonesia",
+    "exportDesc": "Perdagangan grosir produk makanan dan minuman pertanian Indonesia sesuai kepatuhan KBLI 46319. Kami menghubungkan produsen Indonesia dengan pembeli global melalui perdagangan kontrak profesional.",
+    "exportFeatures": ["Produk Makanan Pertanian", "Produk Minuman", "Perdagangan Kontrak", "Akses Pasar Global"],
+    "importTitle": "Perdagangan Impor Global",
+    "importDesc": "Layanan perdagangan impor profesional dan distribusi B2B. Kami mencari produk berkualitas dari pemasok di seluruh dunia dan memfasilitasi masuknya ke pasar Indonesia.",
+    "importFeatures": ["Pengadaan Global", "Distribusi B2B", "Manajemen Kepatuhan", "Koordinasi Logistik"]
+  },
+  "products": {
+    "title": "Produk Ekspor",
+    "subtitle": "Produk Pertanian Indonesia Premium",
+    "inquiry": "Minta Penawaran Ekspor",
+    "coffee": {
+      "name": "Biji Kopi Premium Indonesia",
+      "desc": "Biji kopi Arabika dan Robusta dari Sumatera, Jawa, dan Sulawesi dengan profil rasa yang khas dan aroma yang kaya.",
+      "types": "Arabika, Robusta, Biji Hijau, Sangrai",
+      "packaging": "Kantong vakum, kontainer curah",
+      "market": "Global - Semua benua"
+    },
+    "pepper": {
+      "name": "Lada Hitam & Putih Indonesia",
+      "desc": "Lada hitam dan putih berkualitas premium dari Bangka dan Lampung dengan rasa dan aroma pedas yang kuat.",
+      "types": "Lada Hitam, Lada Putih, Bubuk, Utuh",
+      "packaging": "Kantong tertutup, kontainer curah",
+      "market": "Global - Semua pasar"
+    },
+    "clove": {
+      "name": "Cengkeh Indonesia",
+      "desc": "Cengkeh berkualitas premium dari Maluku dan Sulawesi dengan sifat aromatik yang kuat dan kandungan minyak atsiri.",
+      "types": "Cengkeh Utuh, Tangkai Cengkeh, Bubuk",
+      "packaging": "Kantong tertutup, kontrol kelembaban",
+      "market": "Asia, Timur Tengah, Eropa, Amerika"
+    },
+    "nutmeg": {
+      "name": "Pala & Fuli Indonesia",
+      "desc": "Pala dan fuli premium dari Kepulauan Banda dengan profil rasa hangat, manis, dan aromatik yang khas.",
+      "types": "Pala Utuh, Pala Bubuk, Fuli",
+      "packaging": "Vakum seal, kontrol kelembaban",
+      "market": "Global - Semua benua"
+    },
+    "cinnamon": {
+      "name": "Kayu Manis Indonesia",
+      "desc": "Kulit kayu manis dan bubuk berkualitas tinggi dari Sumatera dengan aroma manis yang khas dan rasa hangat.",
+      "types": "Kulit, Bubuk, Batang, Cassia",
+      "packaging": "Kantong tertutup, kontainer curah",
+      "market": "Global - Semua benua"
+    },
+    "copra": {
+      "name": "Kopra Indonesia",
+      "desc": "Daging kelapa kering (kopra) berkualitas premium untuk produksi minyak kelapa dan pakan ternak dengan kandungan minyak tinggi.",
+      "types": "Grade Pangan, Grade Industri",
+      "packaging": "Karung (25kg, 50kg), pengiriman curah",
+      "market": "Asia, Eropa, Amerika"
+    },
+    "cocoa": {
+      "name": "Biji Kakao Indonesia",
+      "desc": "Biji kakao fermentasi premium dari Sulawesi dengan rasa cokelat yang kaya dan kandungan lemak tinggi.",
+      "types": "Biji Fermentasi, Biji Kering",
+      "packaging": "Karung goni, kontainer curah",
+      "market": "Eropa, Amerika, Asia"
+    },
+    "cashew": {
+      "name": "Kacang Mete Indonesia",
+      "desc": "Kacang mete berkualitas premium dari Nusa Tenggara Timur dengan tekstur lembut dan rasa mentega yang kaya.",
+      "types": "Mentah, Sangrai, Asin, Tawar",
+      "packaging": "Kantong vakum, kaleng",
+      "market": "Global - Semua pasar"
+    },
+    "areca-nut": {
+      "name": "Pinang Kering",
+      "desc": "Pinang kering premium dari Sumatera dan Kalimantan untuk penggunaan tradisional dan industri.",
+      "types": "Utuh Kering, Belah Kering",
+      "packaging": "Karung (25kg, 50kg), pengiriman curah",
+      "market": "Asia, Timur Tengah"
+    },
+    "granulated-sugar": {
+      "name": "Gula Pasir Tebu",
+      "desc": "Gula pasir tebu olahan berkualitas tinggi dari pabrik gula Indonesia dengan ukuran kristal yang konsisten.",
+      "types": "Gula Putih, Grade Premium",
+      "packaging": "Karung (25kg, 50kg), pengiriman curah",
+      "market": "Asia, Afrika, Timur Tengah"
+    },
+    "palm-sugar": {
+      "name": "Gula Aren Indonesia",
+      "desc": "Gula aren tradisional dari pohon aren dengan rasa karamel alami dan indeks glikemik rendah.",
+      "types": "Cetak, Semut, Cair",
+      "packaging": "Kantong tertutup, kontainer",
+      "market": "Asia, Eropa, Amerika"
+    },
+    "charcoal-briquettes": {
+      "name": "Briket Arang Tempurung Kelapa",
+      "desc": "Briket arang tempurung kelapa premium dengan nilai kalori tinggi, waktu bakar lama, dan kandungan abu rendah.",
+      "types": "Heksagonal, Kubus, Bentuk Custom",
+      "packaging": "Kotak karton, kontainer curah",
+      "market": "Timur Tengah, Asia, Eropa"
+    }
+  },
+  "why": {
+    "title": "Mengapa Memilih Kami",
+    "subtitle": "Keunggulan Kompetitif Anda dalam Perdagangan Indonesia",
+    "location": {
+      "title": "Lokasi Strategis",
+      "desc": "Berbasis di Zona Perdagangan Bebas Batam dengan keunggulan bea cukai dan logistik yang efisien."
+    },
+    "expertise": {
+      "title": "Keahlian Ganda",
+      "desc": "Kemampuan perdagangan ekspor dan impor komprehensif dalam satu mitra terpercaya."
+    },
+    "compliance": {
+      "title": "Kepatuhan Penuh",
+      "desc": "Sepenuhnya patuh dengan regulasi NIB, KBLI Indonesia, dan standar perdagangan internasional."
+    },
+    "network": {
+      "title": "Jaringan Global",
+      "desc": "Hubungan yang mapan dengan pemasok, pembeli, dan mitra logistik di seluruh dunia."
+    },
+    "management": {
+      "title": "Tim Profesional",
+      "desc": "Tim manajemen berpengalaman yang berdedikasi untuk kesuksesan bisnis Anda."
+    },
+    "quality": {
+      "title": "Jaminan Kualitas",
+      "desc": "Kontrol kualitas ketat memastikan hanya produk terbaik yang sampai ke mitra kami."
+    }
+  },
+  "legal": {
+    "title": "Legal & Kepatuhan",
+    "subtitle": "Berkomitmen pada Keunggulan Regulasi",
+    "description": "BISA EKSPOR IMPOR BATAM beroperasi dengan kepatuhan penuh terhadap regulasi bisnis Indonesia dan standar perdagangan internasional.",
+    "export": {
+      "title": "Operasi Ekspor",
+      "desc": "Bisnis ekspor kami beroperasi di bawah KBLI 46319, diizinkan untuk perdagangan grosir produk makanan dan minuman pertanian."
+    },
+    "import": {
+      "title": "Operasi Impor",
+      "desc": "Operasi impor kami fokus pada layanan perdagangan dan distribusi B2B, sepenuhnya patuh dengan regulasi impor Indonesia."
+    },
+    "disclaimer": "Disclaimer",
+    "disclaimerText": "BISA EKSPOR IMPOR BATAM adalah perusahaan perdagangan yang bergerak dalam kegiatan ekspor dan impor grosir. Kami tidak terlibat dalam manufaktur, produksi, atau penjualan ritel. Semua kegiatan bisnis dilakukan sesuai dengan NIB (Nomor Induk Berusaha) Indonesia dan klasifikasi KBLI yang berlaku."
+  },
+  "contact": {
+    "title": "Hubungi Kami",
+    "subtitle": "Mari Diskusikan Kebutuhan Perdagangan Anda",
+    "form": {
+      "name": "Nama Lengkap",
+      "email": "Alamat Email",
+      "company": "Nama Perusahaan",
+      "subject": "Subjek",
+      "message": "Pesan Anda",
+      "send": "Kirim Pesan"
+    },
+    "info": {
+      "phone": "Telepon / WhatsApp",
+      "exportEmail": "Penawaran Ekspor",
+      "importEmail": "Penawaran Impor",
+      "address": "Alamat Kantor"
+    },
+    "whatsapp": "Chat di WhatsApp"
+  },
+  "footer": {
+    "tagline": "Perusahaan Ekspor Pertanian Indonesia & Perdagangan Impor Global",
+    "rights": "Hak cipta dilindungi.",
+    "export": "Divisi Ekspor",
+    "import": "Divisi Impor"
+  }
+}

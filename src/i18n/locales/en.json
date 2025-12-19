@@ -1,0 +1,198 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "business": "Our Business",
+    "products": "Export Products",
+    "why": "Why Choose Us",
+    "legal": "Legal & Compliance",
+    "contact": "Contact Us"
+  },
+  "hero": {
+    "title": "Indonesia Agricultural Export & Global Import Solutions",
+    "subtitle": "Promoting Indonesian agricultural products to the global market and facilitating imports from all countries",
+    "exportCta": "Export from Indonesia",
+    "importCta": "Import to Indonesia",
+    "location": "Strategically located in Batam Free Trade Zone"
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Your Trusted Partner in International Trade",
+    "description": "BISA EKSPOR IMPOR BATAM is a professional B2B trading company specializing in Indonesian agricultural exports and global import solutions. Based in Batam's strategic Free Trade Zone, we connect Indonesian producers with international markets.",
+    "vision": "Vision",
+    "visionText": "To become Indonesia's leading agricultural export trading company, recognized globally for quality, compliance, and reliability.",
+    "mission": "Mission",
+    "missionText": "To promote Indonesian agricultural excellence worldwide while facilitating seamless import trading solutions that drive economic growth.",
+    "ceo": "Chief Executive Officer",
+    "ceoDesc": "Responsible for company vision, international trade strategy, and Indonesian export growth.",
+    "viceCeo": "Vice Chief Executive Officer",
+    "viceCeoDesc": "Responsible for import operations, compliance, logistics coordination, and partner relations."
+  },
+  "business": {
+    "title": "Our Business",
+    "subtitle": "Dual Expertise in Export & Import Trading",
+    "exportTitle": "Export from Indonesia",
+    "exportDesc": "Wholesale trading of Indonesian agricultural food & beverage products under KBLI 46319 compliance. We connect Indonesian producers with global buyers through professional contract trading.",
+    "exportFeatures": ["Agricultural Food Products", "Beverage Products", "Contract Trading", "Global Market Access"],
+    "importTitle": "Global Import Trading",
+    "importDesc": "Professional import trading and B2B distribution services. We source quality products from worldwide suppliers and facilitate their entry into the Indonesian market.",
+    "importFeatures": ["Global Sourcing", "B2B Distribution", "Compliance Management", "Logistics Coordination"]
+  },
+  "products": {
+    "title": "Export Products",
+    "subtitle": "Premium Indonesian Agricultural Products",
+    "inquiry": "Request Export Inquiry",
+    "coffee": {
+      "name": "Premium Indonesian Coffee Beans",
+      "desc": "Arabica and Robusta coffee beans from Sumatra, Java, and Sulawesi with distinct flavor profiles and rich aroma.",
+      "types": "Arabica, Robusta, Green Beans, Roasted",
+      "packaging": "Vacuum-sealed bags, bulk containers",
+      "market": "Global - All continents"
+    },
+    "pepper": {
+      "name": "Indonesian Black & White Pepper",
+      "desc": "Premium quality black and white pepper from Bangka and Lampung with strong pungent flavor and aroma.",
+      "types": "Black Pepper, White Pepper, Ground, Whole",
+      "packaging": "Sealed bags, bulk containers",
+      "market": "Global - All markets"
+    },
+    "clove": {
+      "name": "Indonesian Cloves",
+      "desc": "Premium quality cloves from Maluku and Sulawesi with strong aromatic properties and essential oil content.",
+      "types": "Whole Cloves, Clove Stems, Ground",
+      "packaging": "Sealed bags, moisture-controlled",
+      "market": "Asia, Middle East, Europe, Americas"
+    },
+    "nutmeg": {
+      "name": "Indonesian Nutmeg & Mace",
+      "desc": "Premium nutmeg and mace from Banda Islands with distinctive warm, sweet, and aromatic flavor profile.",
+      "types": "Whole Nutmeg, Ground Nutmeg, Mace",
+      "packaging": "Vacuum-sealed, moisture-controlled",
+      "market": "Global - All continents"
+    },
+    "cinnamon": {
+      "name": "Indonesian Cinnamon",
+      "desc": "High-quality cinnamon bark and powder from Sumatra with distinctive sweet aroma and warm flavor.",
+      "types": "Bark, Powder, Sticks, Cassia",
+      "packaging": "Sealed bags, bulk containers",
+      "market": "Global - All continents"
+    },
+    "copra": {
+      "name": "Indonesian Copra",
+      "desc": "Premium quality dried coconut meat (copra) for coconut oil production and animal feed with high oil content.",
+      "types": "Edible Grade, Industrial Grade",
+      "packaging": "Bags (25kg, 50kg), bulk shipments",
+      "market": "Asia, Europe, Americas"
+    },
+    "cocoa": {
+      "name": "Indonesian Cocoa Beans",
+      "desc": "Premium fermented cocoa beans from Sulawesi with rich chocolate flavor and high fat content.",
+      "types": "Fermented Beans, Dried Beans",
+      "packaging": "Jute bags, bulk containers",
+      "market": "Europe, Americas, Asia"
+    },
+    "cashew": {
+      "name": "Indonesian Cashew Nuts",
+      "desc": "Premium quality cashew nuts from East Nusa Tenggara with creamy texture and rich buttery flavor.",
+      "types": "Raw, Roasted, Salted, Unsalted",
+      "packaging": "Vacuum-sealed bags, tin containers",
+      "market": "Global - All markets"
+    },
+    "areca-nut": {
+      "name": "Dried Areca Nut (Betel Nut)",
+      "desc": "Premium dried areca nut (betel nut) from Sumatra and Kalimantan for traditional and industrial use.",
+      "types": "Whole Dried, Split Dried",
+      "packaging": "Bags (25kg, 50kg), bulk shipments",
+      "market": "Asia, Middle East"
+    },
+    "granulated-sugar": {
+      "name": "Granulated Cane Sugar",
+      "desc": "High-quality refined granulated cane sugar from Indonesian sugar mills with consistent crystal size.",
+      "types": "White Sugar, Premium Grade",
+      "packaging": "Bags (25kg, 50kg), bulk shipments",
+      "market": "Asia, Africa, Middle East"
+    },
+    "palm-sugar": {
+      "name": "Indonesian Palm Sugar",
+      "desc": "Traditional palm sugar from arenga palm trees with natural caramel flavor and low glycemic index.",
+      "types": "Block, Granulated, Liquid",
+      "packaging": "Sealed bags, containers",
+      "market": "Asia, Europe, Americas"
+    },
+    "charcoal-briquettes": {
+      "name": "Coconut Shell Charcoal Briquettes",
+      "desc": "Premium coconut shell charcoal briquettes with high calorific value, long burning time, and low ash content.",
+      "types": "Hexagonal, Cube, Custom Shapes",
+      "packaging": "Carton boxes, bulk containers",
+      "market": "Middle East, Asia, Europe"
+    }
+  },
+  "why": {
+    "title": "Why Choose Us",
+    "subtitle": "Your Competitive Advantage in Indonesian Trade",
+    "location": {
+      "title": "Strategic Location",
+      "desc": "Based in Batam Free Trade Zone with streamlined customs and logistics advantages."
+    },
+    "expertise": {
+      "title": "Dual Expertise",
+      "desc": "Comprehensive export and import trading capabilities under one trusted partner."
+    },
+    "compliance": {
+      "title": "Full Compliance",
+      "desc": "Fully compliant with Indonesian NIB, KBLI regulations, and international trade standards."
+    },
+    "network": {
+      "title": "Global Network",
+      "desc": "Established relationships with suppliers, buyers, and logistics partners worldwide."
+    },
+    "management": {
+      "title": "Professional Team",
+      "desc": "Experienced management team dedicated to your business success."
+    },
+    "quality": {
+      "title": "Quality Assurance",
+      "desc": "Rigorous quality control ensuring only the finest products reach our partners."
+    }
+  },
+  "legal": {
+    "title": "Legal & Compliance",
+    "subtitle": "Committed to Regulatory Excellence",
+    "description": "BISA EKSPOR IMPOR BATAM operates in full compliance with Indonesian business regulations and international trade standards.",
+    "export": {
+      "title": "Export Operations",
+      "desc": "Our export business operates under KBLI 46319, authorized for wholesale trading of agricultural food and beverage products."
+    },
+    "import": {
+      "title": "Import Operations",
+      "desc": "Our import operations focus on trading and B2B distribution services, fully compliant with Indonesian import regulations."
+    },
+    "disclaimer": "Disclaimer",
+    "disclaimerText": "BISA EKSPOR IMPOR BATAM is a trading company engaged in wholesale export and import activities. We do not engage in manufacturing, production, or retail sales. All business activities are conducted in accordance with Indonesian NIB (Business Identification Number) and applicable KBLI classifications."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Let's Discuss Your Trading Needs",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "company": "Company Name",
+      "subject": "Subject",
+      "message": "Your Message",
+      "send": "Send Message"
+    },
+    "info": {
+      "phone": "Phone / WhatsApp",
+      "exportEmail": "Export Inquiries",
+      "importEmail": "Import Inquiries",
+      "address": "Office Address"
+    },
+    "whatsapp": "Chat on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Indonesia Agricultural Export & Global Import Trading Company",
+    "rights": "All rights reserved.",
+    "export": "Export Division",
+    "import": "Import Division"
+  }
+}
